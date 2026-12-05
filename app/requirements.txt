@@ -1,0 +1,4 @@
+torch_geometric>=2.6.0
+rdkit>=2024.9.1
+numpy>=1.26.0
+streamlit>=1.40.0

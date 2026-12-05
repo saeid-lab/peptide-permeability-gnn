@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw / large data & local outputs
+data/raw/*.csv
+runs/
+lightning_logs/
+mlruns/
+
+# Environment & secrets
+.env
+*.key
+*.json.secret
+
+# OS / Editor / Local AI notes
+.DS_Store
+.vscode/
+GEMINI.md

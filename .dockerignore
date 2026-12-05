@@ -1,0 +1,15 @@
+.git/
+.github/
+.vscode/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/
+tests/
+01_dataset.py
+02_EDA.py
+03_baseline.py
+04_train_gnn.py
+setup_gnn_env.sh
+GEMINI.md
+README.md
