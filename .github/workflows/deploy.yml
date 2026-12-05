@@ -35,5 +35,8 @@ jobs:
             --allow-unauthenticated \
             --memory 2Gi \
             --cpu 1 \
+            --cpu-throttling \
+            --timeout 60 \
             --min-instances 0 \
-            --max-instances 3
+            --max-instances 1 \
+            --quiet
