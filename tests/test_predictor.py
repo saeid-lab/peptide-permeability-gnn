@@ -1,4 +1,5 @@
 import math
+from pathlib import Path
 import pytest
 from app.predictor import predict_smiles
 
@@ -41,6 +42,7 @@ def test_empty_smiles_raises():
 def test_streamlit_app_renders_cleanly():
     from streamlit.testing.v1 import AppTest
 
-    at = AppTest.from_file("app/app.py", default_timeout=30).run()
+    app_path = Path(__file__).resolve().parent.parent / "app" / "app.py"
+    at = AppTest.from_file(str(app_path), default_timeout=30).run()
     assert not at.exception
     assert len(at.title) == 1
