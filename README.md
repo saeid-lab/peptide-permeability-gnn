@@ -1,6 +1,9 @@
 # 🧬 Cyclic Peptide PAMPA Permeability Predictor (PyTorch Geometric)
 
 [![CI](https://github.com/saeid-lab/peptide-permeability-gnn/actions/workflows/ci.yml/badge.svg)](https://github.com/saeid-lab/peptide-permeability-gnn/actions/workflows/ci.yml)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Google%20Cloud%20Run-4285F4?logo=googlecloud&logoColor=white)](https://peptide-permeability-gnn-288557315780.europe-west1.run.app)
+
+**🚀 Try it live:** [https://peptide-permeability-gnn-288557315780.europe-west1.run.app](https://peptide-permeability-gnn-288557315780.europe-west1.run.app)
 
 End-to-end molecular machine learning product predicting **cyclic peptide membrane permeability (PAMPA $\log P_{\text{app}}$)** directly from SMILES using a **PyTorch Geometric (`GINEConv`) Graph Neural Network**, benchmarked against a **LightGBM** fingerprint baseline on a leak-free **Murcko scaffold split**, containerized with **Docker**, tested with **GitHub Actions CI/CD**, and deployed via **Streamlit** on **Google Cloud Run**.
 
